@@ -1,7 +1,6 @@
 # PowerShell Downloader
 
 ## From this tool you can convert exe to PowerShell code that you can inject into devices (payload)
----
 ### what i need to use this tool? 
 - payload
 - userhash (catbox)
@@ -13,5 +12,5 @@
 -  and you get it.
 
   # Download Tool
-  in web: https://frontevil.vercel.app/powershelldownloader
-  support: https://discord.gg/Q5NMsXMZA9
+  ### in web: https://frontevil.vercel.app/powershelldownloader
+  ### support: https://discord.gg/Q5NMsXMZA9
